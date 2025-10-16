@@ -1,23 +1,26 @@
-import logo from './logo.svg';
+import React from 'react';
+import DataInfo from './components/DataInfo';
+import CursorDemo from './components/CursorDemo';
+import AggregationDemo from './components/AggregationDemo';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+      <header className="header">
+        <h1>MongoDB Курсоры & Агрегации</h1>
+        <p>Демонстрация работы с курсорами и агрегационными запросами в MongoDB</p>
       </header>
+
+      <main className="main">
+        <DataInfo />
+        <CursorDemo />
+        <AggregationDemo />
+      </main>
+
+      <footer className="footer">
+        <p>React + Express + MongoDB Atlas</p>
+      </footer>
     </div>
   );
 }
